@@ -1,0 +1,7 @@
+# Folder dan file yang tidak perlu diunggah ke GitHub
+__pycache__/
+*.pyc
+venv/
+.venv/
+riwayat.csv
+.DS_Store
